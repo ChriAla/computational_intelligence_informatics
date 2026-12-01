@@ -1,0 +1,65 @@
+RBF SVM One-vs-Rest with PCA and 3-fold cross-validation
+Total images: 862
+Class count: 5
+Image size: 32x32 RGB
+Pixel scaling: divide by 255
+Train/test split: 80%/20%
+Cross-validation: StratifiedKFold, 3 folds, shuffle=True, random_state=43
+PCA in each fold: retain 90% variance
+Multiclass strategy: One-vs-Rest
+C values tested: [10, 100, 300, 500, 700, 1000]
+Gamma values tested: [0.002, 0.004, 0.006]
+Combinations tested: 18
+Selected C: 10
+Selected gamma: 0.004
+Mean cross-validation accuracy: 70.54%
+Final training accuracy: 93.76%
+Final test accuracy: 74.57%
+Final PCA components: 38
+Final PCA variance retained: 90.0258%
+Training images: 689
+Test images: 173
+
+Images per class:
+  Alternaria: 170
+  Anthracnose: 132
+  Black Mould Rot: 186
+  Healthy: 208
+  Stem end Rot: 166
+
+Execution times (seconds):
+Loading and scaling: 2.38
+PCA + OVR parameter search: 13.98
+Final PCA fit and training transform: 0.21
+Final PCA test transform: 0.00
+Final OVR SVM training: 0.07
+Training prediction: 0.08
+Test prediction: 0.02
+
+Cross-validation results for each parameter combination:
+{'ovr__estimator__C': 10, 'ovr__estimator__gamma': 0.002}: mean CV accuracy=68.79%, std=2.78%, mean fit time=0.19 sec
+{'ovr__estimator__C': 10, 'ovr__estimator__gamma': 0.004}: mean CV accuracy=70.54%, std=2.26%, mean fit time=0.17 sec
+{'ovr__estimator__C': 10, 'ovr__estimator__gamma': 0.006}: mean CV accuracy=70.39%, std=2.32%, mean fit time=0.21 sec
+{'ovr__estimator__C': 100, 'ovr__estimator__gamma': 0.002}: mean CV accuracy=69.52%, std=2.13%, mean fit time=0.23 sec
+{'ovr__estimator__C': 100, 'ovr__estimator__gamma': 0.004}: mean CV accuracy=69.38%, std=2.95%, mean fit time=0.16 sec
+{'ovr__estimator__C': 100, 'ovr__estimator__gamma': 0.006}: mean CV accuracy=68.36%, std=2.84%, mean fit time=0.15 sec
+{'ovr__estimator__C': 300, 'ovr__estimator__gamma': 0.002}: mean CV accuracy=67.93%, std=2.36%, mean fit time=0.23 sec
+{'ovr__estimator__C': 300, 'ovr__estimator__gamma': 0.004}: mean CV accuracy=68.80%, std=3.20%, mean fit time=0.19 sec
+{'ovr__estimator__C': 300, 'ovr__estimator__gamma': 0.006}: mean CV accuracy=67.92%, std=2.49%, mean fit time=0.18 sec
+{'ovr__estimator__C': 500, 'ovr__estimator__gamma': 0.002}: mean CV accuracy=67.93%, std=2.26%, mean fit time=0.23 sec
+{'ovr__estimator__C': 500, 'ovr__estimator__gamma': 0.004}: mean CV accuracy=68.36%, std=2.84%, mean fit time=0.16 sec
+{'ovr__estimator__C': 500, 'ovr__estimator__gamma': 0.006}: mean CV accuracy=67.78%, std=2.32%, mean fit time=0.17 sec
+{'ovr__estimator__C': 700, 'ovr__estimator__gamma': 0.002}: mean CV accuracy=67.49%, std=2.46%, mean fit time=0.21 sec
+{'ovr__estimator__C': 700, 'ovr__estimator__gamma': 0.004}: mean CV accuracy=68.36%, std=2.84%, mean fit time=0.15 sec
+{'ovr__estimator__C': 700, 'ovr__estimator__gamma': 0.006}: mean CV accuracy=67.78%, std=2.32%, mean fit time=0.21 sec
+{'ovr__estimator__C': 1000, 'ovr__estimator__gamma': 0.002}: mean CV accuracy=67.49%, std=2.26%, mean fit time=0.25 sec
+{'ovr__estimator__C': 1000, 'ovr__estimator__gamma': 0.004}: mean CV accuracy=68.22%, std=2.74%, mean fit time=0.22 sec
+{'ovr__estimator__C': 1000, 'ovr__estimator__gamma': 0.006}: mean CV accuracy=67.78%, std=2.32%, mean fit time=0.20 sec
+
+Test confusion matrix (rows=true, columns=predicted):
+           Alternaria          Anthracnose      Black Mould Rot              Healthy         Stem end Rot
+          Alternaria                   22                    2                    8                    1                    1
+         Anthracnose                    0                   19                    2                    6                    0
+     Black Mould Rot                   10                    1                   22                    1                    3
+             Healthy                    2                    0                    1                   39                    0
+        Stem end Rot                    0                    2                    3                    1                   27

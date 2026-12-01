@@ -1,0 +1,47 @@
+Nearest Neighbor (k-NN) with PCA and 3-fold cross-validation
+Total images: 862
+Class count: 5
+Image size: 32x32 RGB
+Pixel scaling: divide by 255
+Train/test split: 80%/20%
+Cross-validation: StratifiedKFold, 3 folds, shuffle=True, random_state=42
+PCA in each fold: retain 90% variance; fitted on that fold's training portion
+k values tested: [1, 3, 5]
+Selected k: 1
+Mean 3-fold CV accuracy: 63.5650%
+Final PCA components: 38
+Final PCA variance retained: 90.0258%
+Training LOO sample size: 689
+Training LOO sample accuracy: 67.1988%
+Test accuracy: 70.5202%
+Training images: 689
+Test images: 173
+
+Images per class:
+  Alternaria: 170
+  Anthracnose: 132
+  Black Mould Rot: 186
+  Healthy: 208
+  Stem end Rot: 166
+
+Execution times (seconds):
+  Loading and scaling: 1.74
+  PCA + Nearest Neighbor 3-fold search: 1.27
+  Final PCA fit: 0.22
+  Test PCA transform: 0.00
+  Final Nearest Neighbor fit: 0.00
+  Training LOO sample prediction: 2.07
+  Test prediction: 0.00
+
+Cross-validation candidate results:
+{'knn__n_neighbors': 1}: mean accuracy=63.5650%, std=4.0122%, mean fit=0.12 sec, mean score=0.04 sec
+{'knn__n_neighbors': 3}: mean accuracy=61.2468%, std=3.2700%, mean fit=0.11 sec, mean score=0.00 sec
+{'knn__n_neighbors': 5}: mean accuracy=59.0722%, std=2.8895%, mean fit=0.12 sec, mean score=0.01 sec
+
+Test confusion matrix (rows=true, columns=predicted):
+           Alternaria          Anthracnose      Black Mould Rot              Healthy         Stem end Rot
+          Alternaria                   17                    4                   11                    0                    2
+         Anthracnose                    0                   16                    4                    4                    3
+     Black Mould Rot                   10                    1                   23                    1                    2
+             Healthy                    2                    0                    1                   39                    0
+        Stem end Rot                    2                    0                    3                    1                   27

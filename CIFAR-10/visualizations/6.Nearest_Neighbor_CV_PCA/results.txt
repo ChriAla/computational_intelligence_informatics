@@ -1,0 +1,37 @@
+Nearest Neighbor (k-NN) with PCA and 3-fold cross-validation
+================================================================
+k values tested: [1, 3, 5]
+Selected k: 5
+Mean 3-fold CV accuracy: 31.6001%
+Tuning subset size: 10000
+Final PCA components: 99
+Final PCA variance retained: 90.0319%
+Training LOO sample accuracy (2000 images): 39.9500%
+Test accuracy: 38.0800%
+
+Execution times (seconds):
+  Loading and scaling: 0.75
+  3-fold CV parameter search: 71.84
+  Final PCA: 21.57
+  Test PCA transform: 0.09
+  Final Nearest Neighbor fit: 0.02
+  Training LOO sample prediction: 17.67
+  Test prediction: 1.57
+
+Cross-validation candidate results:
+  {'knn__n_neighbors': 1}: mean=30.7800%, std=0.1226%
+  {'knn__n_neighbors': 3}: mean=30.0200%, std=0.1103%
+  {'knn__n_neighbors': 5}: mean=31.6001%, std=0.6904%
+
+Test confusion matrix (rows=true, columns=predicted):
+   airplane automobile       bird        cat       deer        dog       frog      horse       ship      truck
+  airplane        583         10        107         12         49          5         34          5        187          8
+automobile        138        311         84         38        103         22         85         19        163         37
+      bird        107          6        459         48        213         26         90         15         32          4
+       cat         75         16        216        191        163        102        161         24         42         10
+      deer         80          4        243         36        463         21         89         25         37          2
+       dog         65          8        209        133        153        243        126         21         37          5
+      frog         26          1        220         59        234         29        406          4         19          2
+     horse        100         14        143         38        242         54         79        284         34         12
+      ship        153         25         46         34         51         15         20         12        631         13
+     truck        152        111         76         41         86         24         75         32        166        237

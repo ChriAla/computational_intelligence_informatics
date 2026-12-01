@@ -1,0 +1,23 @@
+Linear SVM with PCA
+Selected C: 0.1
+Best validation accuracy: 37.70%
+Final training accuracy: 42.05%
+Final test accuracy: 40.77%
+Tuning PCA components: 97
+Tuning PCA variance retained: 90.0460%
+Final PCA components: 99
+Final PCA variance retained: 90.0319%
+Loading time: 0.69 sec
+Parameter search time: 669.85 sec
+Tuning PCA time: 7.11 sec
+Validation PCA transform time: 0.02 sec
+Final PCA time: 22.11 sec
+Final SVM training time: 559.30 sec
+Training prediction time: 179.62 sec
+Test prediction time: 38.34 sec
+
+Validation results for each C:
+C=0.1: validation accuracy=37.70%, fit time=5.66 sec, prediction time=0.49 sec
+C=1: validation accuracy=37.45%, fit time=39.51 sec, prediction time=0.45 sec
+C=3: validation accuracy=37.20%, fit time=155.41 sec, prediction time=0.56 sec
+C=10: validation accuracy=37.15%, fit time=467.27 sec, prediction time=0.50 sec

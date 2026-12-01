@@ -1,0 +1,104 @@
+RBF SVM with PCA and validation-based parameter selection
+Total images: 862
+Class count: 5
+Image size: 32x32 RGB
+Pixel scaling: divide by 255
+Train/test split: 80%/20%
+Validation split of training data: 20%
+C values tested: [10, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000]
+Gamma values tested: [0.002, 0.003, 0.004, 0.005, 0.006]
+Combinations tested: 55
+Selected C: 10
+Selected gamma: 0.003
+Best validation accuracy: 70.29%
+Final training accuracy: 91.15%
+Final test accuracy: 75.72%
+Tuning PCA components: 37
+Tuning PCA variance retained: 90.0290%
+Final PCA components: 38
+Final PCA variance retained: 90.0258%
+Training images: 689
+Test images: 173
+
+Images per class:
+  Alternaria: 170
+  Anthracnose: 132
+  Black Mould Rot: 186
+  Healthy: 208
+  Stem end Rot: 166
+
+Execution times (seconds):
+Loading and scaling: 1.76
+Parameter search: 1.06
+Tuning PCA: 0.16
+Validation PCA transform: 0.00
+Final PCA: 0.20
+Test PCA transform: 0.00
+Final SVM training: 0.02
+Training prediction: 0.03
+Test prediction: 0.01
+
+Validation results for each parameter combination:
+{'C': 10, 'gamma': 0.002}: validation accuracy=68.84%, fit time=0.01 sec, prediction time=0.01 sec
+{'C': 10, 'gamma': 0.003}: validation accuracy=70.29%, fit time=0.01 sec, prediction time=0.01 sec
+{'C': 10, 'gamma': 0.004}: validation accuracy=68.84%, fit time=0.01 sec, prediction time=0.01 sec
+{'C': 10, 'gamma': 0.005}: validation accuracy=68.84%, fit time=0.01 sec, prediction time=0.01 sec
+{'C': 10, 'gamma': 0.006}: validation accuracy=68.12%, fit time=0.01 sec, prediction time=0.01 sec
+{'C': 100, 'gamma': 0.002}: validation accuracy=64.49%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 100, 'gamma': 0.003}: validation accuracy=69.57%, fit time=0.02 sec, prediction time=0.00 sec
+{'C': 100, 'gamma': 0.004}: validation accuracy=70.29%, fit time=0.02 sec, prediction time=0.00 sec
+{'C': 100, 'gamma': 0.005}: validation accuracy=70.29%, fit time=0.02 sec, prediction time=0.01 sec
+{'C': 100, 'gamma': 0.006}: validation accuracy=70.29%, fit time=0.02 sec, prediction time=0.01 sec
+{'C': 200, 'gamma': 0.002}: validation accuracy=65.94%, fit time=0.02 sec, prediction time=0.00 sec
+{'C': 200, 'gamma': 0.003}: validation accuracy=68.12%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 200, 'gamma': 0.004}: validation accuracy=68.12%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 200, 'gamma': 0.005}: validation accuracy=68.84%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 200, 'gamma': 0.006}: validation accuracy=70.29%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 300, 'gamma': 0.002}: validation accuracy=65.94%, fit time=0.02 sec, prediction time=0.00 sec
+{'C': 300, 'gamma': 0.003}: validation accuracy=67.39%, fit time=0.02 sec, prediction time=0.00 sec
+{'C': 300, 'gamma': 0.004}: validation accuracy=68.12%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 300, 'gamma': 0.005}: validation accuracy=68.84%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 300, 'gamma': 0.006}: validation accuracy=70.29%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 400, 'gamma': 0.002}: validation accuracy=64.49%, fit time=0.02 sec, prediction time=0.00 sec
+{'C': 400, 'gamma': 0.003}: validation accuracy=67.39%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 400, 'gamma': 0.004}: validation accuracy=68.12%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 400, 'gamma': 0.005}: validation accuracy=68.84%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 400, 'gamma': 0.006}: validation accuracy=70.29%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 500, 'gamma': 0.002}: validation accuracy=64.49%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 500, 'gamma': 0.003}: validation accuracy=67.39%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 500, 'gamma': 0.004}: validation accuracy=68.12%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 500, 'gamma': 0.005}: validation accuracy=68.84%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 500, 'gamma': 0.006}: validation accuracy=70.29%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 600, 'gamma': 0.002}: validation accuracy=64.49%, fit time=0.02 sec, prediction time=0.00 sec
+{'C': 600, 'gamma': 0.003}: validation accuracy=67.39%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 600, 'gamma': 0.004}: validation accuracy=68.12%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 600, 'gamma': 0.005}: validation accuracy=68.84%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 600, 'gamma': 0.006}: validation accuracy=70.29%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 700, 'gamma': 0.002}: validation accuracy=64.49%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 700, 'gamma': 0.003}: validation accuracy=66.67%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 700, 'gamma': 0.004}: validation accuracy=68.12%, fit time=0.02 sec, prediction time=0.01 sec
+{'C': 700, 'gamma': 0.005}: validation accuracy=68.84%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 700, 'gamma': 0.006}: validation accuracy=70.29%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 800, 'gamma': 0.002}: validation accuracy=63.77%, fit time=0.02 sec, prediction time=0.00 sec
+{'C': 800, 'gamma': 0.003}: validation accuracy=66.67%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 800, 'gamma': 0.004}: validation accuracy=68.12%, fit time=0.02 sec, prediction time=0.00 sec
+{'C': 800, 'gamma': 0.005}: validation accuracy=68.84%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 800, 'gamma': 0.006}: validation accuracy=70.29%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 900, 'gamma': 0.002}: validation accuracy=63.77%, fit time=0.02 sec, prediction time=0.00 sec
+{'C': 900, 'gamma': 0.003}: validation accuracy=66.67%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 900, 'gamma': 0.004}: validation accuracy=68.12%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 900, 'gamma': 0.005}: validation accuracy=68.84%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 900, 'gamma': 0.006}: validation accuracy=70.29%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 1000, 'gamma': 0.002}: validation accuracy=63.77%, fit time=0.02 sec, prediction time=0.00 sec
+{'C': 1000, 'gamma': 0.003}: validation accuracy=66.67%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 1000, 'gamma': 0.004}: validation accuracy=68.12%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 1000, 'gamma': 0.005}: validation accuracy=68.84%, fit time=0.01 sec, prediction time=0.00 sec
+{'C': 1000, 'gamma': 0.006}: validation accuracy=70.29%, fit time=0.01 sec, prediction time=0.00 sec
+
+Test confusion matrix (rows=true, columns=predicted):
+           Alternaria          Anthracnose      Black Mould Rot              Healthy         Stem end Rot
+          Alternaria                   21                    1                   11                    0                    1
+         Anthracnose                    0                   20                    1                    6                    0
+     Black Mould Rot                   11                    0                   25                    0                    1
+             Healthy                    2                    0                    1                   39                    0
+        Stem end Rot                    1                    2                    2                    2                   26

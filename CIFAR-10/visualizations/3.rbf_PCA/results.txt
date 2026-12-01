@@ -1,0 +1,76 @@
+RBF SVM with PCA and validation-based parameter selection
+Selected C: 10
+Selected gamma: 0.003
+Best validation accuracy: 46.35%
+Final training accuracy: 77.60%
+Final test accuracy: 55.72%
+Tuning PCA components: 97
+Tuning PCA variance retained: 90.0460%
+Final PCA components: 99
+Final PCA variance retained: 90.0319%
+Loading time: 0.65 sec
+Parameter search time: 403.80 sec
+Tuning PCA time: 6.36 sec
+Validation PCA transform time: 0.01 sec
+Final PCA time: 23.22 sec
+Test PCA transform time: 0.07 sec
+Final SVM training time: 299.00 sec
+Training prediction time: 266.66 sec
+Test prediction time: 52.41 sec
+
+Validation results for each parameter combination:
+{'C': 10, 'gamma': 0.002}: validation accuracy=45.70%, fit time=3.30 sec, prediction time=1.42 sec
+{'C': 10, 'gamma': 0.003}: validation accuracy=46.35%, fit time=3.41 sec, prediction time=1.63 sec
+{'C': 10, 'gamma': 0.004}: validation accuracy=46.05%, fit time=4.47 sec, prediction time=1.76 sec
+{'C': 10, 'gamma': 0.005}: validation accuracy=45.05%, fit time=4.70 sec, prediction time=1.60 sec
+{'C': 10, 'gamma': 0.006}: validation accuracy=45.25%, fit time=4.72 sec, prediction time=1.65 sec
+{'C': 100, 'gamma': 0.002}: validation accuracy=44.50%, fit time=6.08 sec, prediction time=1.63 sec
+{'C': 100, 'gamma': 0.003}: validation accuracy=43.80%, fit time=6.26 sec, prediction time=1.69 sec
+{'C': 100, 'gamma': 0.004}: validation accuracy=43.40%, fit time=5.21 sec, prediction time=1.62 sec
+{'C': 100, 'gamma': 0.005}: validation accuracy=44.75%, fit time=5.33 sec, prediction time=1.74 sec
+{'C': 100, 'gamma': 0.006}: validation accuracy=44.30%, fit time=5.36 sec, prediction time=1.66 sec
+{'C': 200, 'gamma': 0.002}: validation accuracy=42.65%, fit time=7.28 sec, prediction time=1.68 sec
+{'C': 200, 'gamma': 0.003}: validation accuracy=43.65%, fit time=6.10 sec, prediction time=1.93 sec
+{'C': 200, 'gamma': 0.004}: validation accuracy=44.05%, fit time=5.29 sec, prediction time=1.87 sec
+{'C': 200, 'gamma': 0.005}: validation accuracy=44.65%, fit time=5.29 sec, prediction time=1.75 sec
+{'C': 200, 'gamma': 0.006}: validation accuracy=44.25%, fit time=5.38 sec, prediction time=1.75 sec
+{'C': 300, 'gamma': 0.002}: validation accuracy=42.95%, fit time=6.41 sec, prediction time=1.63 sec
+{'C': 300, 'gamma': 0.003}: validation accuracy=42.95%, fit time=5.59 sec, prediction time=1.58 sec
+{'C': 300, 'gamma': 0.004}: validation accuracy=44.05%, fit time=5.13 sec, prediction time=1.53 sec
+{'C': 300, 'gamma': 0.005}: validation accuracy=44.65%, fit time=5.21 sec, prediction time=1.88 sec
+{'C': 300, 'gamma': 0.006}: validation accuracy=44.35%, fit time=6.01 sec, prediction time=1.75 sec
+{'C': 400, 'gamma': 0.002}: validation accuracy=42.95%, fit time=7.32 sec, prediction time=1.77 sec
+{'C': 400, 'gamma': 0.003}: validation accuracy=43.05%, fit time=6.04 sec, prediction time=1.73 sec
+{'C': 400, 'gamma': 0.004}: validation accuracy=43.95%, fit time=5.41 sec, prediction time=1.64 sec
+{'C': 400, 'gamma': 0.005}: validation accuracy=44.60%, fit time=5.41 sec, prediction time=1.70 sec
+{'C': 400, 'gamma': 0.006}: validation accuracy=44.35%, fit time=5.48 sec, prediction time=1.71 sec
+{'C': 500, 'gamma': 0.002}: validation accuracy=42.85%, fit time=6.73 sec, prediction time=1.47 sec
+{'C': 500, 'gamma': 0.003}: validation accuracy=43.15%, fit time=6.14 sec, prediction time=1.78 sec
+{'C': 500, 'gamma': 0.004}: validation accuracy=43.90%, fit time=6.68 sec, prediction time=2.40 sec
+{'C': 500, 'gamma': 0.005}: validation accuracy=44.60%, fit time=5.82 sec, prediction time=1.70 sec
+{'C': 500, 'gamma': 0.006}: validation accuracy=44.35%, fit time=5.09 sec, prediction time=1.61 sec
+{'C': 600, 'gamma': 0.002}: validation accuracy=43.00%, fit time=6.63 sec, prediction time=1.61 sec
+{'C': 600, 'gamma': 0.003}: validation accuracy=43.10%, fit time=5.32 sec, prediction time=1.56 sec
+{'C': 600, 'gamma': 0.004}: validation accuracy=43.90%, fit time=4.87 sec, prediction time=1.57 sec
+{'C': 600, 'gamma': 0.005}: validation accuracy=44.60%, fit time=5.09 sec, prediction time=1.50 sec
+{'C': 600, 'gamma': 0.006}: validation accuracy=44.35%, fit time=5.18 sec, prediction time=1.67 sec
+{'C': 700, 'gamma': 0.002}: validation accuracy=43.40%, fit time=6.67 sec, prediction time=1.57 sec
+{'C': 700, 'gamma': 0.003}: validation accuracy=42.90%, fit time=6.10 sec, prediction time=1.78 sec
+{'C': 700, 'gamma': 0.004}: validation accuracy=43.80%, fit time=5.33 sec, prediction time=1.72 sec
+{'C': 700, 'gamma': 0.005}: validation accuracy=44.60%, fit time=5.53 sec, prediction time=1.73 sec
+{'C': 700, 'gamma': 0.006}: validation accuracy=44.35%, fit time=5.45 sec, prediction time=1.68 sec
+{'C': 800, 'gamma': 0.002}: validation accuracy=43.10%, fit time=6.87 sec, prediction time=1.70 sec
+{'C': 800, 'gamma': 0.003}: validation accuracy=42.90%, fit time=5.71 sec, prediction time=1.71 sec
+{'C': 800, 'gamma': 0.004}: validation accuracy=43.80%, fit time=5.62 sec, prediction time=1.73 sec
+{'C': 800, 'gamma': 0.005}: validation accuracy=44.60%, fit time=5.15 sec, prediction time=1.68 sec
+{'C': 800, 'gamma': 0.006}: validation accuracy=44.35%, fit time=5.28 sec, prediction time=1.62 sec
+{'C': 900, 'gamma': 0.002}: validation accuracy=43.10%, fit time=7.51 sec, prediction time=1.72 sec
+{'C': 900, 'gamma': 0.003}: validation accuracy=42.80%, fit time=5.96 sec, prediction time=1.60 sec
+{'C': 900, 'gamma': 0.004}: validation accuracy=43.80%, fit time=5.23 sec, prediction time=1.99 sec
+{'C': 900, 'gamma': 0.005}: validation accuracy=44.60%, fit time=5.54 sec, prediction time=1.62 sec
+{'C': 900, 'gamma': 0.006}: validation accuracy=44.35%, fit time=5.83 sec, prediction time=1.67 sec
+{'C': 1000, 'gamma': 0.002}: validation accuracy=43.10%, fit time=6.63 sec, prediction time=1.59 sec
+{'C': 1000, 'gamma': 0.003}: validation accuracy=42.80%, fit time=5.61 sec, prediction time=1.62 sec
+{'C': 1000, 'gamma': 0.004}: validation accuracy=43.80%, fit time=5.41 sec, prediction time=1.62 sec
+{'C': 1000, 'gamma': 0.005}: validation accuracy=44.60%, fit time=5.21 sec, prediction time=1.98 sec
+{'C': 1000, 'gamma': 0.006}: validation accuracy=44.35%, fit time=5.96 sec, prediction time=1.84 sec

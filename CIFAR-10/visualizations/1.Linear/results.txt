@@ -1,0 +1,26 @@
+CIFAR-10 Linear SVM results
+========================================
+Model: StandardScaler(with_mean=False) + SVC(kernel='linear', C=1)
+Training images: 50000
+Test images: 10000
+Training accuracy: 66.5420%
+Test accuracy: 35.0500%
+
+Execution times (seconds):
+  Loading data: 0.28
+  Model training: 55126.03
+  Training prediction: 4307.52
+  Test prediction: 771.13
+
+Test confusion matrix (rows=true, columns=predicted):
+   airplane automobile       bird        cat       deer        dog       frog      horse       ship      truck
+  airplane        448         58         77         44         33         38         18         39        178         67
+automobile         90        433         50         56         36         45         26         36         64        164
+      bird         99         48        301        109        119         86         94         84         37         23
+       cat         66         71        131        245         80        174        114         46         36         37
+      deer         60         32        176        108        264         93        128         92         24         23
+       dog         57         54        139        207        104        247         70         63         30         29
+      frog         39         49        107        153        105         95        379         39         18         16
+     horse         77         70        105         84        109         82         38        350         29         56
+      ship        164         91         37         49         29         40          9         21        480         80
+     truck        102        209         35         50         39         34         40         56         77        358

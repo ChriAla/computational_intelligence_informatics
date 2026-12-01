@@ -1,0 +1,36 @@
+Linear SVM with PCA and validation
+Dataset: C:\Users\User\ChrisAla\AI Master\υπολογιστική νοημοσύνη\ergasia 1\MangoFruitDDS\SenMangoFruitDDS_original
+Total images: 862
+Classes: Alternaria, Anthracnose, Black Mould Rot, Healthy, Stem end Rot
+Training images: 689
+Test images: 173
+Subtraining images: 551
+Validation images: 138
+Image size: 32x32
+PCA: 90% explained variance, svd_solver=full
+C values: [0.1, 1, 3, 10]
+Validation accuracy by C:
+  C=0.1: 58.6957%
+  C=1: 53.6232%
+  C=3: 52.8986%
+  C=10: 53.6232%
+Selected C: 0.1
+PCA components: 36
+Explained variance ratio sum: 90.1596%
+Training accuracy: 76.7779%
+Test accuracy: 66.4740%
+Execution times (seconds):
+  loading: 1.8577
+  parameter_search: 1.9457
+  final_pca_train: 0.1985
+  final_pca_test: 0.0012
+  final_svm_fit: 0.0302
+  training_prediction: 0.0084
+  test_prediction: 0.0023
+Confusion matrix (rows=true, columns=predicted):
+Classes: ['Alternaria', 'Anthracnose', 'Black Mould Rot', 'Healthy', 'Stem end Rot']
+[[20  0 12  1  1]
+ [ 0 19  0  7  1]
+ [15  2 17  2  1]
+ [ 2  5  2 33  0]
+ [ 3  2  2  0 26]]

@@ -1,0 +1,101 @@
+RBF SVM with 3-fold cross-validation and PCA inside each fold
+Total images: 862
+Class count: 5
+Image size: 32x32 RGB
+Pixel scaling: divide by 255
+Train/test split: 80%/20%
+Cross-validation: StratifiedKFold, 3 folds, shuffle=True, random_state=43
+PCA in each fold: retain 90% variance
+C values tested: [10, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000]
+Gamma values tested: [0.002, 0.003, 0.004, 0.005, 0.006]
+Combinations tested: 55
+Selected C: 10
+Selected gamma: 0.005
+Best mean cross-validation accuracy: 70.68%
+Final training accuracy: 96.08%
+Final test accuracy: 73.99%
+Final PCA components: 38
+Final PCA variance retained: 90.0258%
+Training images: 689
+Test images: 173
+
+Images per class:
+  Alternaria: 170
+  Anthracnose: 132
+  Black Mould Rot: 186
+  Healthy: 208
+  Stem end Rot: 166
+
+Execution times (seconds):
+Loading and scaling: 1.87
+PCA + SVM 3-fold parameter search: 25.42
+Final PCA fit and training transform: 0.24
+Final PCA test transform: 0.00
+Final SVM training: 0.02
+Training prediction: 0.03
+Test prediction: 0.01
+
+Cross-validation results for each parameter combination:
+{'svc__C': 10, 'svc__gamma': 0.002}: mean CV accuracy=67.49%, std=0.99%, mean fit time=0.14 sec
+{'svc__C': 10, 'svc__gamma': 0.003}: mean CV accuracy=68.22%, std=2.32%, mean fit time=0.15 sec
+{'svc__C': 10, 'svc__gamma': 0.004}: mean CV accuracy=69.81%, std=2.06%, mean fit time=0.13 sec
+{'svc__C': 10, 'svc__gamma': 0.005}: mean CV accuracy=70.68%, std=1.95%, mean fit time=0.13 sec
+{'svc__C': 10, 'svc__gamma': 0.006}: mean CV accuracy=70.25%, std=1.79%, mean fit time=0.13 sec
+{'svc__C': 100, 'svc__gamma': 0.002}: mean CV accuracy=69.23%, std=1.96%, mean fit time=0.12 sec
+{'svc__C': 100, 'svc__gamma': 0.003}: mean CV accuracy=69.23%, std=2.49%, mean fit time=0.13 sec
+{'svc__C': 100, 'svc__gamma': 0.004}: mean CV accuracy=68.80%, std=2.00%, mean fit time=0.12 sec
+{'svc__C': 100, 'svc__gamma': 0.005}: mean CV accuracy=69.23%, std=2.35%, mean fit time=0.12 sec
+{'svc__C': 100, 'svc__gamma': 0.006}: mean CV accuracy=69.09%, std=2.32%, mean fit time=0.12 sec
+{'svc__C': 200, 'svc__gamma': 0.002}: mean CV accuracy=68.36%, std=1.31%, mean fit time=0.12 sec
+{'svc__C': 200, 'svc__gamma': 0.003}: mean CV accuracy=67.92%, std=1.96%, mean fit time=0.14 sec
+{'svc__C': 200, 'svc__gamma': 0.004}: mean CV accuracy=67.92%, std=1.78%, mean fit time=0.12 sec
+{'svc__C': 200, 'svc__gamma': 0.005}: mean CV accuracy=68.80%, std=2.13%, mean fit time=0.13 sec
+{'svc__C': 200, 'svc__gamma': 0.006}: mean CV accuracy=68.65%, std=2.13%, mean fit time=0.12 sec
+{'svc__C': 300, 'svc__gamma': 0.002}: mean CV accuracy=68.36%, std=1.61%, mean fit time=0.12 sec
+{'svc__C': 300, 'svc__gamma': 0.003}: mean CV accuracy=67.20%, std=1.24%, mean fit time=0.12 sec
+{'svc__C': 300, 'svc__gamma': 0.004}: mean CV accuracy=68.07%, std=2.15%, mean fit time=0.13 sec
+{'svc__C': 300, 'svc__gamma': 0.005}: mean CV accuracy=68.80%, std=2.13%, mean fit time=0.12 sec
+{'svc__C': 300, 'svc__gamma': 0.006}: mean CV accuracy=68.51%, std=1.95%, mean fit time=0.12 sec
+{'svc__C': 400, 'svc__gamma': 0.002}: mean CV accuracy=68.51%, std=1.46%, mean fit time=0.13 sec
+{'svc__C': 400, 'svc__gamma': 0.003}: mean CV accuracy=67.20%, std=1.24%, mean fit time=0.13 sec
+{'svc__C': 400, 'svc__gamma': 0.004}: mean CV accuracy=68.07%, std=2.15%, mean fit time=0.12 sec
+{'svc__C': 400, 'svc__gamma': 0.005}: mean CV accuracy=68.80%, std=2.13%, mean fit time=0.13 sec
+{'svc__C': 400, 'svc__gamma': 0.006}: mean CV accuracy=68.36%, std=1.78%, mean fit time=0.12 sec
+{'svc__C': 500, 'svc__gamma': 0.002}: mean CV accuracy=68.51%, std=1.46%, mean fit time=0.13 sec
+{'svc__C': 500, 'svc__gamma': 0.003}: mean CV accuracy=67.20%, std=1.24%, mean fit time=0.13 sec
+{'svc__C': 500, 'svc__gamma': 0.004}: mean CV accuracy=68.07%, std=2.15%, mean fit time=0.13 sec
+{'svc__C': 500, 'svc__gamma': 0.005}: mean CV accuracy=68.51%, std=1.81%, mean fit time=0.12 sec
+{'svc__C': 500, 'svc__gamma': 0.006}: mean CV accuracy=68.07%, std=1.46%, mean fit time=0.12 sec
+{'svc__C': 600, 'svc__gamma': 0.002}: mean CV accuracy=68.22%, std=1.27%, mean fit time=0.12 sec
+{'svc__C': 600, 'svc__gamma': 0.003}: mean CV accuracy=67.20%, std=1.24%, mean fit time=0.12 sec
+{'svc__C': 600, 'svc__gamma': 0.004}: mean CV accuracy=68.07%, std=2.15%, mean fit time=0.12 sec
+{'svc__C': 600, 'svc__gamma': 0.005}: mean CV accuracy=68.36%, std=1.66%, mean fit time=0.12 sec
+{'svc__C': 600, 'svc__gamma': 0.006}: mean CV accuracy=68.07%, std=1.46%, mean fit time=0.12 sec
+{'svc__C': 700, 'svc__gamma': 0.002}: mean CV accuracy=68.07%, std=1.24%, mean fit time=0.13 sec
+{'svc__C': 700, 'svc__gamma': 0.003}: mean CV accuracy=67.05%, std=1.07%, mean fit time=0.13 sec
+{'svc__C': 700, 'svc__gamma': 0.004}: mean CV accuracy=67.63%, std=1.60%, mean fit time=0.13 sec
+{'svc__C': 700, 'svc__gamma': 0.005}: mean CV accuracy=68.36%, std=1.66%, mean fit time=0.12 sec
+{'svc__C': 700, 'svc__gamma': 0.006}: mean CV accuracy=68.07%, std=1.46%, mean fit time=0.12 sec
+{'svc__C': 800, 'svc__gamma': 0.002}: mean CV accuracy=68.07%, std=1.24%, mean fit time=0.13 sec
+{'svc__C': 800, 'svc__gamma': 0.003}: mean CV accuracy=67.05%, std=1.07%, mean fit time=0.12 sec
+{'svc__C': 800, 'svc__gamma': 0.004}: mean CV accuracy=67.63%, std=1.60%, mean fit time=0.12 sec
+{'svc__C': 800, 'svc__gamma': 0.005}: mean CV accuracy=68.36%, std=1.66%, mean fit time=0.13 sec
+{'svc__C': 800, 'svc__gamma': 0.006}: mean CV accuracy=68.07%, std=1.46%, mean fit time=0.12 sec
+{'svc__C': 900, 'svc__gamma': 0.002}: mean CV accuracy=67.92%, std=1.07%, mean fit time=0.13 sec
+{'svc__C': 900, 'svc__gamma': 0.003}: mean CV accuracy=66.91%, std=0.92%, mean fit time=0.12 sec
+{'svc__C': 900, 'svc__gamma': 0.004}: mean CV accuracy=67.63%, std=1.60%, mean fit time=0.13 sec
+{'svc__C': 900, 'svc__gamma': 0.005}: mean CV accuracy=68.36%, std=1.66%, mean fit time=0.12 sec
+{'svc__C': 900, 'svc__gamma': 0.006}: mean CV accuracy=68.07%, std=1.46%, mean fit time=0.12 sec
+{'svc__C': 1000, 'svc__gamma': 0.002}: mean CV accuracy=68.07%, std=1.24%, mean fit time=0.13 sec
+{'svc__C': 1000, 'svc__gamma': 0.003}: mean CV accuracy=66.76%, std=0.79%, mean fit time=0.12 sec
+{'svc__C': 1000, 'svc__gamma': 0.004}: mean CV accuracy=67.63%, std=1.60%, mean fit time=0.12 sec
+{'svc__C': 1000, 'svc__gamma': 0.005}: mean CV accuracy=68.36%, std=1.66%, mean fit time=0.13 sec
+{'svc__C': 1000, 'svc__gamma': 0.006}: mean CV accuracy=68.07%, std=1.46%, mean fit time=0.12 sec
+
+Test confusion matrix (rows=true, columns=predicted):
+           Alternaria          Anthracnose      Black Mould Rot              Healthy         Stem end Rot
+          Alternaria                   20                    3                   10                    0                    1
+         Anthracnose                    0                   19                    2                    6                    0
+     Black Mould Rot                   11                    0                   24                    0                    2
+             Healthy                    3                    0                    0                   39                    0
+        Stem end Rot                    1                    2                    2                    2                   26

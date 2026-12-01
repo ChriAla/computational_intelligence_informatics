@@ -1,0 +1,35 @@
+RBF SVM One-vs-Rest with PCA and 3-fold cross-validation
+Selected C: 10
+Selected gamma: 0.004
+Mean cross-validation accuracy: 46.96%
+Final training accuracy: 87.59%
+Final test accuracy: 56.98%
+Final PCA components: 99
+Final PCA variance retained: 90.0319%
+Loading time: 0.44 sec
+PCA + OVR parameter search time: 2089.17 sec
+Final PCA fit time: 19.46 sec
+Test PCA transform time: 0.08 sec
+Final OVR SVM training time: 3737.60 sec
+Training prediction time: 814.44 sec
+Test prediction time: 165.06 sec
+
+Cross-validation results for each parameter combination:
+{'ovr__estimator__C': 10, 'ovr__estimator__gamma': 0.002}: mean CV accuracy=46.54%, mean fit time=16.93 sec
+{'ovr__estimator__C': 10, 'ovr__estimator__gamma': 0.004}: mean CV accuracy=46.96%, mean fit time=16.19 sec
+{'ovr__estimator__C': 10, 'ovr__estimator__gamma': 0.006}: mean CV accuracy=46.38%, mean fit time=16.68 sec
+{'ovr__estimator__C': 100, 'ovr__estimator__gamma': 0.002}: mean CV accuracy=44.85%, mean fit time=23.73 sec
+{'ovr__estimator__C': 100, 'ovr__estimator__gamma': 0.004}: mean CV accuracy=43.12%, mean fit time=20.48 sec
+{'ovr__estimator__C': 100, 'ovr__estimator__gamma': 0.006}: mean CV accuracy=43.18%, mean fit time=17.76 sec
+{'ovr__estimator__C': 300, 'ovr__estimator__gamma': 0.002}: mean CV accuracy=42.95%, mean fit time=23.53 sec
+{'ovr__estimator__C': 300, 'ovr__estimator__gamma': 0.004}: mean CV accuracy=42.42%, mean fit time=18.25 sec
+{'ovr__estimator__C': 300, 'ovr__estimator__gamma': 0.006}: mean CV accuracy=42.81%, mean fit time=16.92 sec
+{'ovr__estimator__C': 500, 'ovr__estimator__gamma': 0.002}: mean CV accuracy=42.15%, mean fit time=23.97 sec
+{'ovr__estimator__C': 500, 'ovr__estimator__gamma': 0.004}: mean CV accuracy=42.13%, mean fit time=18.63 sec
+{'ovr__estimator__C': 500, 'ovr__estimator__gamma': 0.006}: mean CV accuracy=42.79%, mean fit time=17.14 sec
+{'ovr__estimator__C': 700, 'ovr__estimator__gamma': 0.002}: mean CV accuracy=41.84%, mean fit time=24.46 sec
+{'ovr__estimator__C': 700, 'ovr__estimator__gamma': 0.004}: mean CV accuracy=41.96%, mean fit time=18.45 sec
+{'ovr__estimator__C': 700, 'ovr__estimator__gamma': 0.006}: mean CV accuracy=42.79%, mean fit time=17.06 sec
+{'ovr__estimator__C': 1000, 'ovr__estimator__gamma': 0.002}: mean CV accuracy=41.72%, mean fit time=24.28 sec
+{'ovr__estimator__C': 1000, 'ovr__estimator__gamma': 0.004}: mean CV accuracy=41.98%, mean fit time=18.93 sec
+{'ovr__estimator__C': 1000, 'ovr__estimator__gamma': 0.006}: mean CV accuracy=42.79%, mean fit time=16.94 sec

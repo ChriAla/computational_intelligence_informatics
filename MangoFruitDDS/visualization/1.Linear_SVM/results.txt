@@ -1,0 +1,36 @@
+Step 1: Linear SVM without PCA
+==================================
+Total images: 862
+Class count: 5
+Image resize: 32x32 RGB
+Pixel scaling: divide by 255
+Train/test split: 80%/20%
+Split random state: 42
+SVM kernel: linear
+C: 1.0
+Multiclass strategy: one-vs-one
+Training images: 689
+Test images: 173
+Training accuracy: 100.0000%
+Test accuracy: 70.5202%
+
+Images per class:
+  Alternaria: 170
+  Anthracnose: 132
+  Black Mould Rot: 186
+  Healthy: 208
+  Stem end Rot: 166
+
+Execution times (seconds):
+  Loading, resizing and scaling: 1.98
+  Final Linear SVM fit: 0.40
+  Training prediction: 0.68
+  Test prediction: 0.22
+
+Test confusion matrix (rows=true, columns=predicted):
+           Alternaria          Anthracnose      Black Mould Rot              Healthy         Stem end Rot
+          Alternaria                   21                    3                    7                    1                    2
+         Anthracnose                    0                   13                    3                    9                    2
+     Black Mould Rot                    8                    1                   25                    1                    2
+             Healthy                    4                    0                    1                   37                    0
+        Stem end Rot                    1                    1                    4                    1                   26

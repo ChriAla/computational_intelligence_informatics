@@ -1,0 +1,38 @@
+Plain Nearest Class Centroid with PCA
+Total images: 862
+Class count: 5
+Image size: 32x32 RGB
+Pixel scaling: divide by 255
+Train/test split: 80%/20%
+Distance metric: Euclidean
+Centroid shrinkage: disabled
+Parameter search: none
+Final PCA components: 38
+Final PCA variance retained: 90.0258%
+Training accuracy: 56.6038%
+Test accuracy: 53.7572%
+Training images: 689
+Test images: 173
+
+Images per class:
+  Alternaria: 170
+  Anthracnose: 132
+  Black Mould Rot: 186
+  Healthy: 208
+  Stem end Rot: 166
+
+Execution times (seconds):
+  Loading and scaling: 1.75
+  Final PCA fit: 0.22
+  Test PCA transform: 0.00
+  Final Nearest Class Centroid fit: 0.00
+  Training prediction: 0.00
+  Test prediction: 0.10
+
+Test confusion matrix (rows=true, columns=predicted):
+           Alternaria          Anthracnose      Black Mould Rot              Healthy         Stem end Rot
+          Alternaria                   15                    3                    9                    2                    5
+         Anthracnose                    0                   15                    3                    4                    5
+     Black Mould Rot                   20                    2                    9                    3                    3
+             Healthy                    1                   12                    3                   26                    0
+        Stem end Rot                    1                    1                    1                    2                   28
